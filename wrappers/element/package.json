@@ -1,7 +1,20 @@
 {
   "name": "scriviamo-element",
-  "version": "1.0.1",
-  "description": "A web component for the Scriviamo editor: <scriviamo-editor>, for any framework or none",
+  "version": "1.0.2",
+  "description": "<scriviamo-editor>, a web component for Scriviamo, a block-based rich text editor for Bootstrap apps, for any framework or none",
+  "keywords": [
+    "web-component",
+    "custom-element",
+    "form-associated",
+    "scriviamo",
+    "rich text editor",
+    "rich-text-editor",
+    "block editor",
+    "wysiwyg",
+    "editor",
+    "markdown",
+    "bootstrap"
+  ],
   "type": "module",
   "main": "dist/index.js",
   "module": "dist/index.js",

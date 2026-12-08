@@ -1,7 +1,20 @@
 {
   "name": "scriviamo-react",
-  "version": "1.0.1",
-  "description": "React components for the Scriviamo editor",
+  "version": "1.0.2",
+  "description": "React components for Scriviamo, a block-based rich text editor for Bootstrap apps",
+  "keywords": [
+    "react",
+    "react-component",
+    "nextjs",
+    "scriviamo",
+    "rich text editor",
+    "rich-text-editor",
+    "block editor",
+    "wysiwyg",
+    "editor",
+    "markdown",
+    "bootstrap"
+  ],
   "type": "module",
   "main": "dist/index.js",
   "module": "dist/index.js",

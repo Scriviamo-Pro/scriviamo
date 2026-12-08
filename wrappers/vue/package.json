@@ -1,7 +1,21 @@
 {
   "name": "scriviamo-vue",
-  "version": "1.0.1",
-  "description": "Vue 3 components for the Scriviamo editor",
+  "version": "1.0.2",
+  "description": "Vue 3 components for Scriviamo, a block-based rich text editor for Bootstrap apps",
+  "keywords": [
+    "vue",
+    "vue3",
+    "vue-component",
+    "nuxt",
+    "scriviamo",
+    "rich text editor",
+    "rich-text-editor",
+    "block editor",
+    "wysiwyg",
+    "editor",
+    "markdown",
+    "bootstrap"
+  ],
   "type": "module",
   "main": "dist/index.js",
   "module": "dist/index.js",

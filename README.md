@@ -1,13 +1,31 @@
 # Scriviamo
 
-Scriviamo is a block-based rich text editor for the web, written in TypeScript. Its name is
-Italian for "we write" and "let's write".
+**A block-based rich text editor that looks like the rest of your Bootstrap app.** Free and MIT
+licensed, in TypeScript, with components for React, Vue, Angular and plain HTML.
 
-A document is a list of blocks, called nodes: paragraphs, headings, lists, quotes, code,
-tables, images, and any node types you add. Each block edits its own content, and the editor
-saves documents as JSON and reads and writes HTML, Markdown and plain text.
+[![npm](https://img.shields.io/npm/v/scriviamo)](https://www.npmjs.com/package/scriviamo)
+[![MIT license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
-This repository is the free edition, MIT licensed.
+**[Try the live demo](https://scriviamo.dev/#demo)** · [Documentation](https://scriviamo.dev/docs/) · [Pricing for Pro](https://scriviamo.dev/#pricing) · [Questions and ideas](https://github.com/Scriviamo-Pro/scriviamo/discussions)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://scriviamo.dev/assets/img/readme/editor-dark.png">
+  <img alt="The Scriviamo editor: a toolbar above a document with a heading, formatted text, an inline formula and an alert" src="https://scriviamo.dev/assets/img/readme/editor-light.png">
+</picture>
+
+Scriviamo is Italian for "we write" and "let's write". A document is a list of blocks, called
+nodes: paragraphs, headings, lists, quotes, code, tables, images, and any node types you add.
+Each block edits its own content, and the editor saves documents as JSON and reads and writes
+HTML, Markdown and plain text.
+
+## Why Scriviamo
+
+- **It matches your app.** The interface is built from Bootstrap 5's styles and follows its theme variables and light and dark color modes, so there's nothing to restyle.
+- **Your documents stay portable.** JSON, HTML, Markdown and plain text in and out, and the same HTML rendered on a server in Node with no browser.
+- **It fits your framework.** Components for React, Vue and Angular, a `<scriviamo-editor>` web component for everything else, and Next.js, Nuxt and Angular starter apps with server rendering.
+- **It's accessible and international.** It's checked with axe-core on every test run, has a keyboard shortcut list and keyboard alternatives for resizing and maps, and the interface comes in ten languages, right to left included.
+- **It checks what's saved.** A document schema checks and cleans saved documents in the browser or on a server: block types, safe link and media addresses, and size limits.
+- **It grows with you.** The free edition is a complete editor with 16 add-ons. [Scriviamo Pro](https://scriviamo.dev/#pricing) adds columns, PDF, Word and EPUB export, importers from other editors, version history, track changes and real-time collaboration, and documents that use them still open in the free edition.
 
 ## Features
 
@@ -49,13 +67,12 @@ Scriviamo is a base package plus add-ons, all ES modules.
 | `focus` | Focus mode and typewriter scrolling |
 | `readability` | Grade level and long sentences in the status bar |
 | `dictation` | Voice typing |
-| `editorjs`, `tiptap`, `quill`, `lexical`, `suneditor`, `ckeditor` | Loading documents saved by Editor.js, TipTap and ProseMirror, Quill, Lexical, SunEditor and CKEditor |
 
 `src/examples/` has two example node types an application might add: a text block with its own
 commands, and an embedded YouTube video.
 
 Premium add-ons, such as columns, footnotes, templates, PDF export, an AI writing assistant,
-data tables, an inspector panel and real-time collaboration, are available separately from [scriviamo.dev](https://scriviamo.dev/). Documents
+data tables, an inspector panel, importers from other editors and real-time collaboration, are available separately from [scriviamo.dev](https://scriviamo.dev/). Documents
 that use them still open in the free edition, which keeps their blocks unchanged.
 
 ## Requirements
