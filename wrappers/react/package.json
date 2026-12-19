@@ -1,6 +1,6 @@
 {
   "name": "scriviamo-react",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "React components for Scriviamo, a block-based rich text editor for Bootstrap apps",
   "keywords": [
     "react",

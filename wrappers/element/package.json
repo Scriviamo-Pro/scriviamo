@@ -1,6 +1,6 @@
 {
   "name": "scriviamo-element",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "<scriviamo-editor>, a web component for Scriviamo, a block-based rich text editor for Bootstrap apps, for any framework or none",
   "keywords": [
     "web-component",
