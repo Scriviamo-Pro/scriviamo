@@ -1,6 +1,6 @@
 {
   "name": "scriviamo-vue",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Vue 3 components for Scriviamo, a block-based rich text editor for Bootstrap apps",
   "keywords": [
     "vue",

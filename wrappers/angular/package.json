@@ -1,6 +1,6 @@
 {
   "name": "scriviamo-angular",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Angular components for Scriviamo, a block-based rich text editor for Bootstrap apps",
   "keywords": [
     "angular",
